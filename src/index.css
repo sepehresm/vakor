@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --vakor-font: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  --vakor-primary: #0f2922;
+  --vakor-primary-soft: #164236;
+  --vakor-accent: #fbbf24;
+  --vakor-accent-text: #0f2922;
+}
+
+@layer base {
+  body {
+    font-family: var(--vakor-font);
+  }
+}
+
+.vakor-dark {
+  background-color: #0b1311 !important;
+  color: #e2e8f0 !important;
+}
+
+.vakor-dark .vakor-card {
+  background-color: #13201c !important;
+  border-color: #243832 !important;
+  color: #e2e8f0 !important;
+}
+
+.vakor-dark .vakor-card-muted {
+  background-color: #0e1815 !important;
+  border-color: #1f312b !important;
+  color: #cbd5e1 !important;
+}
+
+.vakor-dark .vakor-text-main {
+  color: #f8fafc !important;
+}
+
+.vakor-dark .vakor-text-sub {
+  color: #94a3b8 !important;
+}
